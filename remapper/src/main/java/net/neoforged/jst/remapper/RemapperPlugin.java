@@ -1,18 +1,18 @@
-package net.neoforged.jst.tinyremapper;
+package net.neoforged.jst.remapper;
 
 import net.neoforged.jst.api.SourceTransformer;
 import net.neoforged.jst.api.SourceTransformerPlugin;
 
-public class TinyRemapperPlugin implements SourceTransformerPlugin {
+public class RemapperPlugin implements SourceTransformerPlugin {
 
     @Override
     public String getName() {
-        return "tinyremapper";
+        return "remapper";
     }
 
     @Override
     public SourceTransformer createTransformer() {
-        return new TinyRemapperTransformer();
+        return new RemapperTransformer();
     }
 
 }

@@ -4,4 +4,5 @@ plugins {
 
 dependencies {
     implementation project(':api')
+    implementation 'net.neoforged:srgutils:1.0.9'
 }

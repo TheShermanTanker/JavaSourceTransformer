@@ -35,7 +35,7 @@ dependencies {
     include project(":accesstransformers")
     include project(':interfaceinjection')
     include project(':unpick')
-    include project(':tinyremapper')
+    include project(':remapper')
 
     testImplementation platform("org.junit:junit-bom:$junit_version")
     testImplementation 'org.junit.jupiter:junit-jupiter'
